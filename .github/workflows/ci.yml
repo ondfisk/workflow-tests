@@ -39,6 +39,14 @@ jobs:
         with:
           persist-credentials: false
 
+      - name: Display SHA
+        run: |
+            cat $GITHUB_SHA
+
+      - name: Display Event
+        run: |
+            cat $GITHUB_EVENT_PATH
+            
       - name: Display Event
         run: |
             cat $GITHUB_EVENT_PATH
