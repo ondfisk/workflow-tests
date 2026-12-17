@@ -45,7 +45,7 @@ jobs:
 
       - name: Display Event
         run: |
-            cat $GITHUB_EVENT_PATH
+            echo $GITHUB_EVENT_PATH
             
       - name: Display Event
         run: |
