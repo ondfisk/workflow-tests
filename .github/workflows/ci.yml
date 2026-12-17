@@ -41,11 +41,11 @@ jobs:
 
       - name: Display SHA
         run: |
-            cat $GITHUB_SHA
+            echo $GITHUB_SHA
 
       - name: Display Event
         run: |
-            echo $GITHUB_EVENT_PATH
+            cat $GITHUB_EVENT_PATH
             
       - name: Display Event
         run: |
